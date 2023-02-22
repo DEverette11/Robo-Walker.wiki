@@ -15,6 +15,7 @@
 * Rating: (E) ESRB
 * Target: Casual Players
 ### i. HIGH CONCEPT
+Robo-Walker is a puzzle game where players build a level out of pieces in order to create a pathway for the robot to get to the exit. Players must build the level correctly in order for the robot to get to the exit while avoiding hazards or collecting keys.
 Help guide this robot home! 
 ## 2. GAME FEATURES
 ### i. UNIQUE SELLING POINTS
