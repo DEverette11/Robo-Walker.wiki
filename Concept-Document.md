@@ -1,11 +1,11 @@
 # CONTENTS
-[1. GAME OVERVIEW](https://github.com/DEverette11/Robo-Walker/wiki/Concept-Document#1-game-overview)
-     [i. HIGH CONCEPT](https://github.com/DEverette11/Robo-Walker/wiki/Concept-Document#i-high-concept)
-[2. GAME FEATURES](https://github.com/DEverette11/Robo-Walker/wiki/Concept-Document#2-game-features)
-     [i. UNIQUE SELLING POINTS](https://github.com/DEverette11/Robo-Walker/wiki/Concept-Document#i-unique-selling-points)
-[3. GAME OBJECTIVES](https://github.com/DEverette11/Robo-Walker/wiki/Concept-Document#3-game-objectives)
-     [i. SUB-OBJECTIVES](https://github.com/DEverette11/Robo-Walker/wiki/Concept-Document#i-sub-objectives)
-[4. PREMISE](https://github.com/DEverette11/Robo-Walker/wiki/Concept-Document#4-premise)
+[1. GAME OVERVIEW](https://github.com/DEverette11/Robo-Walker/wiki/Concept-Document#1-game-overview)  
+     [i. HIGH CONCEPT](https://github.com/DEverette11/Robo-Walker/wiki/Concept-Document#i-high-concept)  
+[2. GAME FEATURES](https://github.com/DEverette11/Robo-Walker/wiki/Concept-Document#2-game-features)  
+     [i. UNIQUE SELLING POINTS](https://github.com/DEverette11/Robo-Walker/wiki/Concept-Document#i-unique-selling-points)  
+[3. GAME OBJECTIVES](https://github.com/DEverette11/Robo-Walker/wiki/Concept-Document#3-game-objectives)  
+     [i. SUB-OBJECTIVES](https://github.com/DEverette11/Robo-Walker/wiki/Concept-Document#i-sub-objectives)  
+[4. PREMISE](https://github.com/DEverette11/Robo-Walker/wiki/Concept-Document#4-premise)  
      [i. GAME SETTING](https://github.com/DEverette11/Robo-Walker/wiki/Concept-Document#i-game-setting)
      [ii. PLAYER'S ROLE](https://github.com/DEverette11/Robo-Walker/wiki/Concept-Document#ii-player's-role)
 ## 1. GAME OVERVIEW
@@ -15,10 +15,13 @@
 * Rating: (E) ESRB
 * Target: Casual Players
 ### i. HIGH CONCEPT
+Help guide this robot home! 
 ## 2. GAME FEATURES
 ### i. UNIQUE SELLING POINTS
+* Unique puzzles
+* 
 ## 3. GAME OBJECTIVES
-The objective of the game is to build the level so the robot can walk to the goal successfully. The robot will not be controlled by the player and can be affected by parts of the level.
+The objective of the game is to guide a robot to the exit by building a level with the pieces given to the player.
 ### i. SUB OBJECTIVES
 Players will also have to option of collecting bonus stars as they build the level while having to make the robot avoid hazards in the level pieces.
 ## 4. PREMISE
