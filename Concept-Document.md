@@ -1,5 +1,5 @@
 # CONTENTS
-[1. GAME OVERVIEW](https://github.com/DEverette11/Robo-Walker/wiki/Concept-Document/#1-game-overview)
+[1. GAME OVERVIEW](https://github.com/DEverette11/Robo-Walker/wiki/Concept-Document#1-game-overview)
 ## 1. GAME OVERVIEW
 * Title: Robo-Walker
 * Platform: PC Standalone
