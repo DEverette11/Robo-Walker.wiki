@@ -26,8 +26,8 @@ Robo-Walker is a puzzle game where players build a platforming level out of piec
 
 ## 2. GAME FEATURES
 ### i. UNIQUE SELLING POINTS
-* Unique puzzle mechanics
-* Fun and interactive puzzles 
+* Unique and interactive puzzle mechanic by building levels using platforms
+* Collectable coins throughout the levels
 
 ***
 
