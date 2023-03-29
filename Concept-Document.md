@@ -34,7 +34,7 @@ Robo-Walker is a puzzle game where players build a platforming level out of piec
 ## 3. GAME OBJECTIVES
 The objective of the game is to guide a robot to the exit by building a level with the pieces given to the player.
 ### i. SUB OBJECTIVES
-Players will also have to option of collecting bonus stars as they build the level while having to make the robot avoid hazards in the level pieces.
+Players will also have to option of collecting bonus coins as they build the level while having to make the robot avoid hazards in the level pieces.
 
 ***
 
