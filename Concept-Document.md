@@ -8,6 +8,7 @@
 1. [PREMISE](https://github.com/DEverette11/Robo-Walker/wiki/Concept-Document#4-premise)  
    1. [GAME SETTING](https://github.com/DEverette11/Robo-Walker/wiki/Concept-Document#i-game-setting)
    1. [PLAYER'S ROLE](https://github.com/DEverette11/Robo-Walker/wiki/Concept-Document#ii-player's-role)
+![Game Screenshot](https://user-images.githubusercontent.com/73131489/228574488-ab311d7c-a553-49a5-9f26-a1d68f10f089.PNG)
 
 ***
 
